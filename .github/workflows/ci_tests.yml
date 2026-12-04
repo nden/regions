@@ -3,7 +3,7 @@ name: CI Tests
 on:
   push:
     branches:
-      - main
+      - '*'
     tags:
       - '*'
   pull_request:
@@ -116,6 +116,12 @@ jobs:
             toxposargs: --remote-data=any
             allow_failure: true
             prefix: '(Allowed failure)'
+
+          - os: ubuntu-latest
+            python: '3.15'
+            tox_env: 'asdf-schemas'
+            allow_failure: false
+            prefix: ''
 
     steps:
       - name: Check out repository
