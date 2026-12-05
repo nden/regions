@@ -111,17 +111,17 @@ jobs:
             prefix: ''
 
           - os: ubuntu-latest
+            python: '3.14'
+            tox_env: 'asdf-schemas'
+            allow_failure: false
+            prefix: ''
+
+          - os: ubuntu-latest
             python: '3.15'
             tox_env: 'py315-test-devdeps'
             toxposargs: --remote-data=any
             allow_failure: true
             prefix: '(Allowed failure)'
-
-          - os: ubuntu-latest
-            python: '3.14'
-            tox_env: 'asdf-schemas'
-            allow_failure: false
-            prefix: ''
 
     steps:
       - name: Check out repository
