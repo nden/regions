@@ -160,6 +160,6 @@ jobs:
       with:
         python-version: '3.13'
     - name: Install dependencies
-      run: cd photutils && python -m pip install -e .[test] asdf-astropy
+      run: cd regions && python -m pip install -e .[test] asdf-astropy
     - name: Validate ASDF schemas
-      run: cd photutils && pytest photutils/resources/schemas
+      run: cd regions && pytest regions/resources/schemas
