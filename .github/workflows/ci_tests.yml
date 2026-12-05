@@ -162,4 +162,4 @@ jobs:
     - name: Install dependencies
       run: cd regions && python -m pip install -e .[test] asdf-astropy
     - name: Validate ASDF schemas
-      run: cd regions && pytest regions/resources/schemas
+      run: cd regions && pytest regions/io/asdf/resources/schemas
