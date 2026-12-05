@@ -118,7 +118,7 @@ jobs:
             prefix: '(Allowed failure)'
 
           - os: ubuntu-latest
-            python: '3.15'
+            python: '3.14'
             tox_env: 'asdf-schemas'
             allow_failure: false
             prefix: ''
